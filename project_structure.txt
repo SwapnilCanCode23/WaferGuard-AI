@@ -1,0 +1,16 @@
+.
+├── datasets
+│   └── mvtec
+├── inspect_dataset.py
+├── models
+├── notebooks
+├── outputs
+├── project_structure.txt
+├── results
+│   └── Patchcore
+├── src
+├── test_imports.py.save
+├── train_patchcore.py
+└── train_patchcore_folder.py
+
+9 directories, 5 files
